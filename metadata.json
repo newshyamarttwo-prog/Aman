@@ -1,0 +1,6 @@
+{
+  "name": "Aman AI",
+  "description": "Aman AI — Community Cooperative Banking platform for transparent savings, deposits, affordable loans, investments, and member-owned digital banking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

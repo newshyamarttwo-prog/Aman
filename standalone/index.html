@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aman AI — Community Banking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">Aman AI</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#plans">Plans</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary" onclick="openAuth('login')">Login</button>
+        <button type="button" class="menu-btn" onclick="toggleMobileMenu()">Menu</button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="#about" onclick="toggleMobileMenu()">About</a>
+      <a href="#services" onclick="toggleMobileMenu()">Services</a>
+      <a href="#plans" onclick="toggleMobileMenu()">Plans</a>
+      <a href="#gallery" onclick="toggleMobileMenu()">Gallery</a>
+      <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Aman AI · Cooperative Community Banking · Kalaiya, Bara</p>
+        <h1>Welcome to Community Banking</h1>
+        <p class="lead">
+          A cooperative banking initiative built to empower communities with transparent records,
+          affordable loans, safe deposits, and member-owned digital access.
+        </p>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" onclick="openAuth('login')">Login</button>
+          <button type="button" class="btn btn-outline" onclick="openAuth('register')">Register</button>
+          <button type="button" class="btn btn-dark" onclick="openModal('appModal')">Download App</button>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Aman AI Cooperative Ledger</h3>
+        <div class="stat-grid">
+          <div class="stat-box"><span>Net Balance</span><strong>NPR 5,000.00</strong></div>
+          <div class="stat-box"><span>Total Deposits</span><strong>NPR 5,000.00</strong></div>
+          <div class="stat-box"><span>Total Investments</span><strong>NPR 500.00</strong></div>
+          <div class="stat-box"><span>Amount per Share</span><strong>NPR 1,000.00</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow">Cooperative Initiative</p>
+      <h2>About Us</h2>
+      <p>
+        Welcome to <strong>Aman AI</strong>, a cooperative banking initiative built to empower our
+        community. We believe in transparent, secure, and people-focused financial services that help
+        members save, invest, and grow together.
+      </p>
+      <p>
+        Our mission is to provide affordable loans, safe deposit options, and fair investment
+        opportunities for individuals and groups. By pooling resources, we ensure that every member
+        benefits from collective strength and shared prosperity.
+      </p>
+
+      <h3>What makes us different?</h3>
+      <div class="grid-2">
+        <div class="card"><strong>Community-driven:</strong> owned and managed by members</div>
+        <div class="card"><strong>Transparent records:</strong> every transaction is logged and accessible</div>
+        <div class="card"><strong>Fair interest rates:</strong> designed to support growth, not burden</div>
+        <div class="card"><strong>Digital access:</strong> simple dashboards, reports, and secure online services</div>
+      </div>
+      <p class="mt-20">
+        Whether you are saving for the future, requesting a loan, or investing in community projects,
+        Aman AI is here to support you every step of the way.
+      </p>
+    </div>
+  </section>
+
+  <!-- Vision, Mission & Core Values -->
+  <section id="vision" class="section">
+    <div class="container">
+      <p class="eyebrow">Purpose &amp; Direction</p>
+      <h2>Vision &amp; Mission</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Our Vision</h3>
+          <p>
+            To be the most trusted community-driven cooperative bank, enabling financial independence
+            and prosperity for every member.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Our Mission</h3>
+          <p>
+            To deliver accessible, transparent, and affordable banking services that empower
+            individuals and groups to save, invest, and grow together.
+          </p>
+        </div>
+      </div>
+
+      <h2 class="mt-40">Our Core Values</h2>
+      <div class="grid-4">
+        <div class="card">
+          <span class="num">01.</span>
+          <h3>Integrity</h3>
+          <p>We uphold honesty and fairness in every transaction.</p>
+        </div>
+        <div class="card">
+          <span class="num">02.</span>
+          <h3>Transparency</h3>
+          <p>Clear records and open communication build trust with our members.</p>
+        </div>
+        <div class="card">
+          <span class="num">03.</span>
+          <h3>Growth</h3>
+          <p>We empower members to achieve financial independence and prosperity.</p>
+        </div>
+        <div class="card">
+          <span class="num">04.</span>
+          <h3>Community</h3>
+          <p>Our strength lies in collective effort and shared success.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow">Cooperative Offerings</p>
+      <h2>Our Services</h2>
+      <div class="grid-2">
+        <div class="card">
+          <span class="num">01.</span>
+          <h3>Deposits</h3>
+          <p>Secure savings accounts with fair interest rates and Nepali calendar tracking (2083).</p>
+        </div>
+        <div class="card">
+          <span class="num">02.</span>
+          <h3>Investments</h3>
+          <p>Opportunities to grow wealth through community projects with daily interest tracking.</p>
+        </div>
+        <div class="card">
+          <span class="num">03.</span>
+          <h3>Loans</h3>
+          <p>Affordable loans designed to support growth, not burden, with flexible repayment.</p>
+        </div>
+        <div class="card">
+          <span class="num">04.</span>
+          <h3>Digital Banking</h3>
+          <p>Easy dashboards, reports, and secure online services for members and admins.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Plans -->
+  <section id="plans" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Flexible Group Tiers</p>
+          <h2>Service Plans</h2>
+        </div>
+        <div class="billing-toggle" role="group" aria-label="Billing interval">
+          <button type="button" id="monthlyBtn" class="active" onclick="setBilling('monthly')">Monthly</button>
+          <button type="button" id="annualBtn" onclick="setBilling('annual')">Annual</button>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <div class="card plan-card">
+          <h3>Basic Plan (Free)</h3>
+          <p>Ideal for community groups starting out.</p>
+          <div class="price" data-monthly="NPR 000/mo" data-annual="NPR 0,000/year">NPR 000/mo</div>
+          <ul>
+            <li>Savings Account</li>
+            <li>Basic Loan Access</li>
+            <li>Online Dashboard</li>
+          </ul>
+          <button type="button" class="btn btn-outline full" onclick="openPlanModal('Basic Plan (Free)')">Buy Now</button>
+        </div>
+
+        <div class="card plan-card featured">
+          <h3>Standard Plan</h3>
+          <p>Best for growing community groups.</p>
+          <div class="price" data-monthly="NPR 0,000/mo" data-annual="NPR 00,000/year">NPR 0,000/mo</div>
+          <ul>
+            <li>Savings + Investment</li>
+            <li>Loan Discounts</li>
+            <li>Group Reports</li>
+          </ul>
+          <button type="button" class="btn btn-primary full" onclick="openPlanModal('Standard Plan')">Buy Now</button>
+        </div>
+
+        <div class="card plan-card">
+          <h3>Premium Plan</h3>
+          <p>For larger groups with advanced needs.</p>
+          <div class="price" data-monthly="NPR 0,000/mo" data-annual="NPR 00,000/year">NPR 0,000/mo</div>
+          <ul>
+            <li>Advanced Investment Tools</li>
+            <li>Higher Loan Limits</li>
+            <li>Priority Support</li>
+          </ul>
+          <button type="button" class="btn btn-outline full" onclick="openPlanModal('Premium Plan')">Buy Now</button>
+        </div>
+
+        <div class="card plan-card">
+          <h3>Enterprise Plan</h3>
+          <p>Tailored for cooperatives &amp; institutions.</p>
+          <div class="price" data-monthly="NPR 0,000/mo" data-annual="NPR 00,000/year">NPR 0,000/mo</div>
+          <ul>
+            <li>Custom Solutions</li>
+            <li>Dedicated Manager</li>
+            <li>Full Digital Banking Suite</li>
+          </ul>
+          <button type="button" class="btn btn-outline full" onclick="openPlanModal('Enterprise Plan')">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow">Platform Previews</p>
+      <h2>Gallery</h2>
+      <div class="grid-3">
+        <button type="button" class="card gallery-item" onclick="openGallery('Dashboards — Financial Summary', 'Net Balance: NPR 5,000.00 | Total Deposits: NPR 5,000.00 | Total Investments: NPR 500.00')">
+          <h3>Dashboards</h3>
+          <p>Financial overview of Net Balance, Deposits, Investments, Withdrawals, and Expenses.</p>
+        </button>
+        <button type="button" class="card gallery-item" onclick="openGallery('Dashboards — Group Overview', 'Amount Remaining: NPR 4,500.00 | Amount per Share: NPR 1,000.00 | Active Members: 2 | Total Share: 5')">
+          <h3>Dashboards</h3>
+          <p>Group metrics including remaining balance, share value, and active members.</p>
+        </button>
+        <button type="button" class="card gallery-item" onclick="openGallery('Members in Action', 'Add Member ID #138 | Name: Aman | Mobile: 9801065996 | Shares: 1')">
+          <h3>Members in Action</h3>
+          <p>Onboard members with ID, joining date, contact details, and share count.</p>
+        </button>
+        <button type="button" class="card gallery-item" onclick="openGallery('Deposits in Action', 'Deposit Year (Nepali): 2083 | Month: Shrawan | Status: Verified')">
+          <h3>Deposits in Action</h3>
+          <p>Record verified savings deposits with Nepali calendar year and month tracking.</p>
+        </button>
+        <button type="button" class="card gallery-item" onclick="openGallery('Investments in Action', 'Principal: NPR 500.00 | Annual Interest: 12.00% | Start Date: 2026-08-07')">
+          <h3>Investments in Action</h3>
+          <p>Issue community loans or investments with custom principal and interest rates.</p>
+        </button>
+        <button type="button" class="card gallery-item" onclick="openGallery('Payments in Action', 'Investment ID #4 | Principal: Rs. 500.00 | Accrued Interest: Rs. 0.16 | Discount Supported')">
+          <h3>Payments in Action</h3>
+          <p>Calculate accrued interest, apply discounts, and settle principal or interest.</p>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <p class="eyebrow">Get in Touch</p>
+      <h2>Contact Us</h2>
+      <div class="contact-grid">
+        <form id="contactForm" class="card form-stack" onsubmit="submitContact(event)">
+          <div class="grid-2">
+            <label>Name <input type="text" id="cName" placeholder="Name" required /></label>
+            <label>Email <input type="email" id="cEmail" placeholder="Email Id" required /></label>
+          </div>
+          <div class="grid-2">
+            <label>Mobile Number <input type="text" id="cMobile" placeholder="Mobile Number" required /></label>
+            <label>Address <input type="text" id="cAddress" placeholder="Address" required /></label>
+          </div>
+          <label>Message <textarea id="cMessage" rows="4" placeholder="Type your message here." required></textarea></label>
+          <div id="contactStatus" class="status-msg" hidden></div>
+          <div class="form-actions">
+            <button type="reset" class="btn btn-outline" onclick="document.getElementById('contactStatus').hidden = true">Reset</button>
+            <button type="submit" class="btn btn-primary">Submit</button>
+          </div>
+        </form>
+
+        <div class="card">
+          <h3>Contact Details</h3>
+          <dl class="details-list">
+            <div><dt>Name</dt><dd>Aman</dd></div>
+            <div><dt>Contact Number</dt><dd><a href="tel:+9779801065996">+977-9801065996</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:ay9701066@gmail.com">ay9701066@gmail.com</a></dd></div>
+            <div><dt>WhatsApp</dt><dd><a href="https://wa.me/9779801065996" target="_blank" rel="noreferrer">Chat on WhatsApp</a></dd></div>
+            <div><dt>Address</dt><dd>Kalaiya, Bara</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span><strong>Aman AI</strong> · Community Cooperative Banking</span>
+      <span>Design by <strong>Aman</strong> · Kalaiya, Bara</span>
+    </div>
+  </footer>
+
+  <!-- Auth Modal (Login & Join Group) -->
+  <div id="authModal" class="modal" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="authTitle">Welcome — Sign in or Register</h3>
+        <button type="button" class="close-btn" onclick="closeModal('authModal')">&times;</button>
+      </div>
+      <div class="tabs">
+        <button type="button" id="loginTab" class="active" onclick="switchAuth('login')">Login</button>
+        <button type="button" id="registerTab" onclick="switchAuth('register')">Join Group</button>
+      </div>
+
+      <form id="loginForm" class="form-stack" onsubmit="submitLogin(event)">
+        <label>Username <input type="text" id="loginUser" placeholder="aman" required /></label>
+        <label>Password <input type="password" id="loginPass" placeholder="aman123" required /></label>
+        <p class="hint">Forgot Password: Ask Admin to reset.</p>
+        <div id="loginMsg" class="status-msg" hidden></div>
+        <button type="submit" class="btn btn-primary full">Login</button>
+      </form>
+
+      <form id="registerForm" class="form-stack" hidden onsubmit="submitRegister(event)">
+        <div class="grid-2">
+          <label>Group Name <input type="text" required /></label>
+          <label>Contact Person <input type="text" required /></label>
+        </div>
+        <div class="grid-2">
+          <label>Mobile <input type="text" required /></label>
+          <label>Email <input type="email" required /></label>
+        </div>
+        <div class="grid-2">
+          <label>Address <input type="text" required /></label>
+          <label>Join Date <input type="date" required /></label>
+        </div>
+        <div class="grid-2">
+          <label>Username <input type="text" required /></label>
+          <label>Password <input type="password" required /></label>
+        </div>
+        <div id="regMsg" class="status-msg" hidden></div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-outline" onclick="closeModal('authModal')">Cancel</button>
+          <button type="submit" class="btn btn-primary">Add Group</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Plans Coming Soon Modal -->
+  <div id="planModal" class="modal" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="planModalTitle">Service Plans — Coming Soon</h3>
+        <button type="button" class="close-btn" onclick="closeModal('planModal')">&times;</button>
+      </div>
+      <p>Our service plans are under development. Stay tuned for exciting features and group packages.</p>
+      <p class="mt-10"><strong>Enjoy our Free Plan for now — available to all members!</strong></p>
+      <div class="form-actions mt-20">
+        <button type="button" class="btn btn-outline" onclick="closeModal('planModal')">Back to Home</button>
+        <button type="button" class="btn btn-primary" onclick="closeModal('planModal'); openAuth('register')">Start Free Plan</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- App Download Modal -->
+  <div id="appModal" class="modal" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>Download Aman AI App</h3>
+        <button type="button" class="close-btn" onclick="closeModal('appModal')">&times;</button>
+      </div>
+      <p>Package: Aman_AI.apk · Support: ay9701066@gmail.com | +977-9801065996 | Kalaiya, Bara</p>
+      <div class="form-actions mt-20">
+        <button type="button" class="btn btn-primary" onclick="closeModal('appModal')">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="galleryModal" class="modal" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="galleryTitle">Preview</h3>
+        <button type="button" class="close-btn" onclick="closeModal('galleryModal')">&times;</button>
+      </div>
+      <p id="galleryDetails"></p>
+      <div class="form-actions mt-20">
+        <button type="button" class="btn btn-primary" onclick="closeModal('galleryModal')">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
